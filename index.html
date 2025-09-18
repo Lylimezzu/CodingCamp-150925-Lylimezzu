@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>a simple to-do list web application</title>
+
+    <!-- CSS file link -->
+    <link rel="stylesheet" href="CSS\style.css">
+
+    <!-- Tailwind CSS CDN link -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+    <!-- Header section -->
+    <header>
+        <h1 class="text-3xl font-bold p-6">Meine List</h1>
+    </header>
+
+    <!-- Main section  -->
+    <main>
+        <form>
+            <input type="text" id="todo-Input" placeholder="add your new to do" class="border border-gray-300 rounded p-2 m-2 w-full">
+            <input type="date" id="todo-Date" class="border border-gray-300 rounded p-2 m-2 w-full">
+            <button type="button" onclick="addTodo()" class="bg-blue-500 text-white rounded p-2 m-2 w-full"> Add New </button>
+        </form>
+
+        <!-- list of to-do -->
+         <section class="mt-6 w-full">
+            <header>
+                <h2 class="text-2xl font-bold">Your Tasks:</h2>
+            </header>
+
+            <ul class="mt-4 border border-gray-300 rounded p-4" id="todo-List">
+                <li class="border-b border-gray-500 py-2">마르타  - <span class="text-gray-500">1999-07-30</span></li>
+                <li class="border-b border-gray-500 py-2">에리카 - <span class="text-gray-500">2001-05-25</span></li>
+                <li class="border-b border-gray-500 py-2">라일리 - <span class="text-gray-500">2005-12-18</span></li>
+            </ul>
+         </section>
+         
+    </main>
+
+    <!-- Footer section -->
+    <footer>
+        <p class="mt-8">&copy; 2025 이앟름 (My To-Do List Website) </p>
+    </footer>
+
+    <!-- JavaScript file link -->
+    <script src="JS\scrpit.js"></script>
+</body>
+</html>
